@@ -9,4 +9,4 @@ SSC has 2 parts:
 
 Let's talk about them and see how we can try them from scratch on clean Sitecore instance.
 
-Yiu can get more information about supporting CORS and Authentication. This information is not in abovementioned official Sitecore documentation. Moreover, there are some issues related to authentication in Entity Services and sharing authentication cookie in subsequent requests, configuring to have multiple origins. //TBD: I will try to cover this information here.
+You can get more information about supporting CORS and Authentication. This information is not in abovementioned official Sitecore documentation. Moreover, there are some issues related to authentication in Entity Services and sharing authentication cookie in subsequent requests, configuring to have multiple origins. //TBD: I will try to cover this information here.
