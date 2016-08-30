@@ -21,7 +21,7 @@
 
 Do request of following URL: 
 
-`http://your-site-hostname/sitecore/api/ssc/item/EB2E4FFD-2761-4653-B052-26A64D385227/children?includeStandardTemplateFields=False&database=master`
+GET `http://your-site-hostname/sitecore/api/ssc/item/EB2E4FFD-2761-4653-B052-26A64D385227/children?includeStandardTemplateFields=False&database=master`
 
 Try to guess what do all of those parameters in URL mean?
 
@@ -36,6 +36,25 @@ Right, you need to be authenticated in order to do CRUD operations on items. So,
 Update setting `<setting name="Sitecore.Services.AnonymousUser" value="sitecore\ServicesAPI" />` in the file `Sitecore.Services.Client.config` to have `value="sitecore\admin"`. So, your requests will arrive Sitecore server skipping authentication and beeing treated as ones that are coming from admin user.
 
 >**One more important note**: of course skipping real authentication and exposing service for everybody to be automatically "logged-in" as "admin" is not recommended practice on production systems and should be used only for testing purposes.
+
+The request should be created in such way:
+* PATCH `http://your-site-hostname/sitecore/api/ssc/item/110D559F-DEA5-42EA-9C1C-8A5DF7E70EF9/?database=master&language=en`
+* Add `Content-Type: application/json` header to the request
+* Add request body. For example if you would like to update value of the field "title":
+
+```json
+{
+    "Title": "new value"
+}
+```
+
+You will get `204 No Content` as a response. That means the request was handled successfully.
+
+### Add new item
+
+//TBD
+
+### Remove item
 
 //TBD
 
