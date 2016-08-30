@@ -4,8 +4,8 @@ SSC is `RESTful` interface to the Sitecore application that can be extended usin
 
 SSC has 2 parts:
 
-1. Item Services
-1. Entity Services
+1. [Item Services](https://github.com/ivanbuzyka/Sitecore.SSC.EntityService.Example/wiki/Item-Services)
+1. [Entity Services] (https://github.com/ivanbuzyka/Sitecore.SSC.EntityService.Example/wiki/Entity-Services)
 
 Let's talk about them and see how we can try them from scratch on clean Sitecore instance.
 
