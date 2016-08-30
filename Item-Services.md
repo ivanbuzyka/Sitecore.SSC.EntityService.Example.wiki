@@ -31,7 +31,7 @@ Try to guess what do all of those parameters in URL mean?
 
 Remember that Sitecore code is executed inside of current context user?  
 Guess what?  
-Right, you need to be authenticated in order to do CRUD operations on items. So, either you are welcome to read about [authentication in SSC](../Sitecore.SSC.EntityService.Example/wiki/Authentication) or you can do a following trick:
+Right, you need to be authenticated in order to do CRUD operations on items. So, either you are welcome to read about [authentication in SSC](../wiki/Authentication) or you can do a following trick:
 
 Update setting `<setting name="Sitecore.Services.AnonymousUser" value="sitecore\ServicesAPI" />` in the file `Sitecore.Services.Client.config` to have `value="sitecore\admin"`. So, your requests will arrive Sitecore server skipping authentication and beeing treated as ones that are coming from admin user.
 
