@@ -1,3 +1,3 @@
-# Supporting CORS
+# How to configure CORS
 
 //TBD
