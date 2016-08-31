@@ -52,9 +52,24 @@ You will get `204 No Content` as a response. That means the request was handled 
 
 ### Add new item
 
-//TBD
+Do the POST request to `https://your-site-hostname/sitecore/api/ssc/item/sitecore%2Fcontent?database=master`. Add of course `Content-Type: application/json` header to that request and following sample json to the request body:
+
+```json
+{
+    "ItemName" : "TestItem1",
+    "TemplateID" : "76036F5E-CBCE-46D1-AF0A-4143F9B557AA",
+    "Title" : "Test title"
+}
+```
+
+You will get `201 Created` as respinse and new item with name `TestItem1` is created under `sitecore/content` tree in `master` DB.
 
 ### Remove item
 
-//TBD
+Do DELETE `http://your-site-hostname/sitecore/api/ssc/item/6CEE4462-D203-4283-B7FC-AA402ADABB7B?database=master` request (don't forget Content-Type!) with the guid of the item that you would like to remove.  
+You'll get `201 No Content` as a response and item is removed.
+
+### More actions to do
+
+Check out [SSC documentation](https://sdn.sitecore.net/Reference/Sitecore%207/Developers%20Guide%20to%20Sitecore%20Services%20Client.aspx) and try more actions described there.
 
