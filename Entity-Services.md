@@ -1,3 +1,69 @@
 # Implementing an Entity Service
 
+## The actions to do
+
+1. Install a clean version of Sitecore 8.1.
+1. Clone [this project](../..) and deploy that to Sitecore instance
+1. Take a look at the class `TestEntityController` that is inherited from `EntityService<TestEntity>`  
+
+it looks empty:
+
+```csharp
+using System.Net.Http;
+using System.Web.Http.Cors;
+using Sitecore.Services.Core;
+using Sitecore.Services.Infrastructure.Sitecore.Services;
+using Sitecore.SSC.EntityServicesExammple.Models;
+using Sitecore.SSC.EntityServicesExammple.Repositories;
+
+namespace Sitecore.SSC.EntityServicesExammple.Controllers
+{
+    [ServicesController]
+    public class TestEntityController : EntityService<TestEntity>
+    {
+        public TestEntityController() : this(new TestEntityRepository())
+        {
+        }
+
+        public TestEntityController(IRepository<TestEntity> repository) : base(repository)
+        {
+        }
+
+    }
+}
+```
+
+But that inheritance from `EntityService<TestEntity>` do the job for us. Explore `TestEntityRepository` and the methods implemented there.
+You don't need to take care of routes in this case in order to request Entity Service. Sitecore will use own routing agreement.
+
+So in order to request that service (for example `GetAll()` method) you need to do something like this:  
+GET `http://your-host-name/sitecore/api/ssc/Sitecore-SSC-EntityServicesExammple-Controllers/TestEntity`  
+
+What we see after `sitecore/api/ssc/` path there is namespace and controller name of `TestEntityController` class (without 'controller' suffix). The dots ('.') should be exchanged by dash '-' character.  
+
+So as a response you'll get following json (just the collection of that `TestEntity` objects hard-coded in the repository):
+
+```json
+[
+  {
+    "Title": "Title 1",
+    "Text": "sitecore\\admin is current user",
+    "Id": "a75b508b-a21a-4052-9578-3216ccdb7226",
+    "Url": "http://sc81server/sitecore/api/ssc/Sitecore-SSC-EntityServicesExammple-Controllers/TestEntity/a75b508b-a21a-4052-9578-3216ccdb7226"
+  },
+  {
+    "Title": "Title 2",
+    "Text": "web is current DB name",
+    "Id": "e1136893-ac44-48bf-b522-5cd0f0492fa2",
+    "Url": "http://sc81server/sitecore/api/ssc/Sitecore-SSC-EntityServicesExammple-Controllers/TestEntity/e1136893-ac44-48bf-b522-5cd0f0492fa2"
+  }
+]
+```
+
+## What about CRUD operations?
+
+Theoretically, all the CRUD operations should be already supported, what you need to do is to implement the methods in repository correctly.  
+For example method `Delete(TestEntity entity)` in `TestEntityRepository` will be executed as soon as you do the following call:  
+DELETE `http://your-host-name/sitecore/api/ssc/Sitecore-SSC-EntityServicesExammple-Controllers/TestEntity/e1136893-ac44-48bf-b522-5cd0f0492fa2`. ID is the ID of the object that should be removed from the repository. 
+
 //TBD
