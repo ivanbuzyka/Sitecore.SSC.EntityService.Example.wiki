@@ -1,3 +1,3 @@
 # How to configure CORS
 
-//TBD
+//TBD + use hier examples with JavaScript calls
