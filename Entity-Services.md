@@ -66,4 +66,9 @@ Theoretically, all the CRUD operations should be already supported, what you nee
 For example method `Delete(TestEntity entity)` in `TestEntityRepository` will be executed as soon as you do the following call:  
 DELETE `http://your-host-name/sitecore/api/ssc/Sitecore-SSC-EntityServicesExammple-Controllers/TestEntity/e1136893-ac44-48bf-b522-5cd0f0492fa2`. ID is the ID of the object that should be removed from the repository. 
 
+
+## Yet another way to do Services: "ServicesApiController"
+
+There is one more option how to create custom web services (I would say Entity Services, but not sure whether it is right name here since it is not Entity Services as it should be).
+You can create your own ApiController that should be inherited from Sitecore's `ServicesApiController`. In this case, you need to take care of registering of appropriate route in order to be able to call that controller by URL.
 //TBD
