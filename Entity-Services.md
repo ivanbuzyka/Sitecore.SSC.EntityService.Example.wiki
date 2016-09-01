@@ -3,7 +3,7 @@
 ## The actions to do
 
 1. Install a clean version of Sitecore 8.1.
-1. Clone [this project](../..) and deploy that to Sitecore instance
+1. Clone [this project](../..) and publish that in Visual Studio to Sitecore instance
 1. Take a look at the class `TestEntityController` that is inherited from `EntityService<TestEntity>`  
 
 it looks empty:
@@ -69,6 +69,7 @@ DELETE `http://your-host-name/sitecore/api/ssc/Sitecore-SSC-EntityServicesExammp
 
 ## Yet another way to do Services: "ServicesApiController"
 
-There is one more option how to create custom web services (I would say Entity Services, but not sure whether it is right name here since it is not Entity Services as it should be).
-You can create your own ApiController that should be inherited from Sitecore's `ServicesApiController`. In this case, you need to take care of registering of appropriate route in order to be able to call that controller by URL.
-//TBD
+There is one more option how to create custom web services (I would say Entity Services, but not sure whether it is right name here since it is something different but not Entity Services).
+You can create your own ApiController that should be inherited from Sitecore's `ServicesApiController`. In this case, you need to take care of registering of an appropriate route in order to be able to call that controller by URL.
+
+Be careful if you plan to create some custom "global" authorization filters for such controllers that are inherited from "ServicesApiController", Sitecore functionality contains also some, so you may break Sitecore features. 
