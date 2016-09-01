@@ -72,4 +72,25 @@ DELETE `http://your-host-name/sitecore/api/ssc/Sitecore-SSC-EntityServicesExammp
 There is one more option how to create custom web services (I would say Entity Services, but not sure whether it is right name here since it is something different but not Entity Services).
 You can create your own ApiController that should be inherited from Sitecore's `ServicesApiController`. In this case, you need to take care of registering of an appropriate route in order to be able to call that controller by URL.
 
-Be careful if you plan to create some custom "global" authorization filters for such controllers that are inherited from "ServicesApiController", Sitecore functionality contains also some, so you may break Sitecore features. 
+See an example in this project: the class `ExampleServiceController` and the class `RegisterHttpRoutes` that registers appropriate route. That route registration happens in the `initialize` pipeline:
+
+```xml
+<configuration xmlns:patch="http://www.sitecore.net/xmlconfig/">
+  <sitecore>
+    <pipelines>
+      <initialize>
+        <processor patch:after="processor[@type='Sitecore.Pipelines.Loader.EnsureAnonymousUsers, Sitecore.Kernel']"
+          type="Sitecore.SSC.EntityServicesExammple.Pipelines.RegisterHttpRoutes, Sitecore.SSC.EntityServicesExammple" />
+      </initialize>
+    </pipelines>
+  </sitecore>
+</configuration>
+```
+
+So, let's do a request from Postman:  
+
+GET `http://your-host-name/sitecore/api/exampleservice/` 
+
+You'll get json content in the response.
+
+>**Note**: Be careful if you plan to create some custom "global" authorization filters for such controllers that are inherited from "ServicesApiController", Sitecore functionality contains also some, so you may break Sitecore features. 
