@@ -93,4 +93,4 @@ GET `http://your-host-name/sitecore/api/exampleservice/`
 
 You'll get json content in the response.
 
->**Note**: Be careful if you plan to create some custom "global" authorization filters for such controllers that are inherited from "ServicesApiController", Sitecore functionality contains also some, so you may break Sitecore features. 
+>**Note**: Be careful if you plan to create some custom "global" authorization filters for such controllers that are inherited from "ServicesApiController", Sitecore functionality contains also some, so you may break Sitecore them. 
