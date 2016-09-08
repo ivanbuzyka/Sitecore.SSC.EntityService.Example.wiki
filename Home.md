@@ -1,6 +1,6 @@
 ## Sitecore Services Client
 
-SSC is `RESTful` interface to the Sitecore application that can be extended using Item Services. See [official Sitecore documentation](https://sdn.sitecore.net/Reference/Sitecore%207/Developers%20Guide%20to%20Sitecore%20Services%20Client.aspx) for more information. 
+SSC is `RESTful` interface to the Sitecore application that can be extended using Item Services. See official Sitecore documentation on [SDN](https://sdn.sitecore.net/Reference/Sitecore%207/Developers%20Guide%20to%20Sitecore%20Services%20Client.aspx) and on DOC site [here](https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/sitecoreservicesclient_security) and [here](https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/sitecoreservicesclient) for more information. 
 
 `SSC` has 2 parts:
 
