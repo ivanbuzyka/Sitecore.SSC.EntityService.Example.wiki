@@ -1,6 +1,6 @@
 # Playing with Item Services
 
-UPDATE: at the time of writing of these wiki articles, the SSC documentation was finally published on doc website. 
+**UPDATE**: at the time of writing of these wiki articles, the SSC documentation was finally published on doc website. 
 Check out following articles related to Item Services:
 * [Item Services] (https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/the_itemservice)
 * [The RESTful API for the ItemService] (https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/the_restful_api_for_the_itemservice)
