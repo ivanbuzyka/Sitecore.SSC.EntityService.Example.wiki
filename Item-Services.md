@@ -1,5 +1,14 @@
 # Playing with Item Services
 
+UPDATE: at the time of writing of these wiki articles, the SSC documentation was finally published on doc website. 
+Check out following articles related to Item Services:
+* [Item Services] (https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/the_itemservice)
+* [The RESTful API for the ItemService] (https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/the_restful_api_for_the_itemservice)
+* [Using the Item Services from JavaScript] (https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/using_the_itemservice_from_javascript)
+
+> **Note**: please be careful with JavaScripts, there are [some issues] (..\wiki\Authentication-cookie-sharing) related to authentication cookie sharing.
+
+
 ## The actions to do
 
 ### Get an item
@@ -71,5 +80,5 @@ You'll get `201 No Content` as a response and item is removed.
 
 ### More actions to do
 
-Check out [SSC documentation](https://sdn.sitecore.net/Reference/Sitecore%207/Developers%20Guide%20to%20Sitecore%20Services%20Client.aspx) and try more actions described there.
+Check out new [SSC documentation](https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/the_restful_api_for_the_itemservice) and try more actions described there.
 
