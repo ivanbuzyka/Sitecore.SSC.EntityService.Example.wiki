@@ -9,9 +9,9 @@ Check out following articles related to Entity Services:
 * [Using EntityService from JavaScript] (https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/using_the_entityservice_from_javascript)
 * [The EntityService and CORS] (https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecoreservicesclient/the_entityservice_and_cors)
 
-> **NOTE**: there are some issues for turning on CORS for EntityService as it is described in the article mentioned above. Read more about that [here] (..\wiki\Supporting-CORS)
+> **NOTE**: there are some issues for turning on CORS for EntityService as it is described in the article mentioned above. Read more about that [here] (../Supporting-CORS)
 
-> **Note 2**: there is also a problem when using Sitecore JavaScript API for calling of EntityService. It is currently not possible (at least for Sitecore 8.1 Update-3) to share authentication cookie. Read more in [this wiki article] (..\Authentication-cookie-sharing)
+> **Note 2**: there is also a problem when using Sitecore JavaScript API for calling of EntityService. It is currently not possible (at least for Sitecore 8.1 Update-3) to share authentication cookie. Read more in [this wiki article] (../Authentication-cookie-sharing)
 
 ## The actions to do
 
